@@ -14,7 +14,7 @@ Flutter AI Toolkit 채팅에서 고친 질문과 다시 만든 답변을 모두 
 flutter pub add chat_branches
 ```
 
-pub.dev 에 올라가기 전에는 저장소를 바로 가리킵니다.
+아직 게시되지 않은 `main` 의 변경을 쓰려면 저장소를 바로 가리킵니다.
 
 ```yaml
 dependencies:

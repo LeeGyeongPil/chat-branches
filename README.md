@@ -14,7 +14,7 @@ Keep every edited question and regenerated answer as a switchable branch (`< 2/3
 flutter pub add chat_branches
 ```
 
-Until the package is on pub.dev, use the repository directly:
+To use changes on `main` that are not yet published, point at the repository instead:
 
 ```yaml
 dependencies:
