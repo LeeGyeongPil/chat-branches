@@ -3,7 +3,7 @@ description: >-
   Keep every edited question and regenerated answer as a switchable branch
   ("< 2/3 >") in Flutter AI Toolkit chats. Wraps any LlmProvider; includes a
   pure-Dart conversation tree with JSON save and restore.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/LeeGyeongPil/chat-branches
 repository: https://github.com/LeeGyeongPil/chat-branches
 issue_tracker: https://github.com/LeeGyeongPil/chat-branches/issues
